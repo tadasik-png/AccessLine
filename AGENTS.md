@@ -25,7 +25,7 @@
 
 - `00_company/`: 会社全体の目的、ルール、用語集
 - `shared/inbox/`: 指示、報告、質問、承認依頼、エラー共有
-- `shared/outputs/`: note、YouTube、台本、レポート、画像などの成果物
+- `shared/outputs/`: note、YouTube、スクリプト、レポート、テンプレート、プロンプト、画像などの成果物
 - `shared/knowledge/`: 何度も使う業務ルール
 - `shared/tasks/`: タスク管理用のメモや一覧
 - `memory/`: 事業、プロジェクト、意思決定の記録
@@ -34,11 +34,13 @@
 
 ## 成果物の保存ルール
 
-- note記事は `shared/outputs/note/` に保存します。
-- YouTube Shorts関連は `shared/outputs/youtube/` に保存します。
-- 台本やプロンプトは `shared/outputs/scripts/` に保存します。
-- 分析や月次報告は `shared/outputs/reports/` に保存します。
-- 画像や画像生成プロンプトは `shared/outputs/images/` に保存します。
+- note本文、記事、販売文は `shared/outputs/note/` に保存します。
+- YouTube企画、台本、構成表は `shared/outputs/youtube/` に保存します。
+- スクリプト、コード、自動化ファイルは `shared/outputs/scripts/` に保存します。
+- 調査・レビュー・月次などのレポートは `shared/outputs/reports/` に保存します。
+- テンプレート類は `shared/outputs/templates/` に保存します。
+- 画像生成・動画生成プロンプトは `shared/outputs/prompts/` に保存します。
+- 画像ファイルや画像素材は `shared/outputs/images/` に保存します。
 
 ## 承認が必要な作業
 

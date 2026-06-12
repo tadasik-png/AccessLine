@@ -111,13 +111,13 @@ shared/inbox/instructions/
 
 主な保存先:
 
-- note記事: `shared/outputs/note/`
-- YouTube関連: `shared/outputs/youtube/`
-- 台本: `shared/outputs/scripts/`
-- レポート: `shared/outputs/reports/`
-- テンプレート: `shared/outputs/templates/`
-- プロンプト: `shared/outputs/prompts/`
-- 画像関連: `shared/outputs/images/`
+- note本文、記事、販売文: `shared/outputs/note/`
+- YouTube企画、台本、構成表: `shared/outputs/youtube/`
+- スクリプト、コード、自動化ファイル: `shared/outputs/scripts/`
+- 調査・レビュー・月次などのレポート: `shared/outputs/reports/`
+- テンプレート類: `shared/outputs/templates/`
+- 画像生成・動画生成プロンプト: `shared/outputs/prompts/`
+- 画像ファイルや画像素材: `shared/outputs/images/`
 
 ### Step 9：`00_secretary_department/final_reports/` に最終報告を作る
 

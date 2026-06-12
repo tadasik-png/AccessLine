@@ -35,16 +35,26 @@ AccessLineは、CodexをAI社員チームとして使うための作業フォル
 
 ## 仕事を依頼する流れ
 
-1. `shared/inbox/instructions/` に指示を書く
-2. 必要な部署の `AGENTS.md` を参考に作業する
-3. 成果物を `shared/outputs/` に保存する
-4. 報告を `shared/inbox/reports/` に残す
-5. 判断したことを `memory/decision_log.md` に追記する
+初心者は、まず秘書AIに依頼することを基本にします。
+秘書AIが依頼内容を整理し、必要なら質問し、担当部署へ振り分けます。
+
+基本の流れ:
+
+1. 秘書AIに依頼する
+2. 秘書AIが目的、成果物、担当部署、確認事項を整理する
+3. 必要に応じて `shared/inbox/instructions/` に指示書を作る
+4. 担当部署が必要な `AGENTS.md` や `skills/` を参考に作業する
+5. 成果物を `shared/outputs/` に保存する
+6. 報告を `shared/inbox/reports/` または `00_secretary_department/final_reports/` に残す
+7. 重要な判断を `memory/decision_log.md` に追記する
+
+慣れてきたら、上級者や定型作業では `shared/inbox/instructions/` に直接指示書を書いても構いません。
+迷った場合は、秘書AI経由を基本にします。
 
 ## 秘書AIの使い方
 
 初めて使う場合は、いきなり各部署へ依頼するのではなく、まず秘書AIに依頼内容を渡します。
-秘書AIは、目的、成果物、担当部署、確認が必要な点を整理し、必要に応じて各部署へ仕事を振り分けます。
+秘書AIは、目的、成果物、担当部署、確認が必要な点を整理し、必要に応じて質問してから各部署へ仕事を振り分けます。
 
 ### 依頼受付テンプレートを使う
 
@@ -105,7 +115,8 @@ AccessLineは、CodexをAI社員チームとして使うための作業フォル
 
 ### 1. 指示書を作成する
 
-まず `shared/inbox/instructions/` に指示書を作ります。
+秘書AIに依頼内容を渡し、必要に応じて `shared/inbox/instructions/` に指示書を作ります。
+慣れている作業では、ユーザーが直接 `shared/inbox/instructions/` に指示書を書いても構いません。
 ファイル名は日付、プロジェクト名、作業内容が分かる名前にします。
 
 例:
@@ -287,11 +298,13 @@ YYYY-MM-DD_プロジェクト名_作業内容.md
 
 ## outputsの役割
 
-- `note/`: note記事、販売記事、構成案
-- `youtube/`: YouTube Shortsのネタ、構成、タイトル案
-- `scripts/`: 台本、プロンプト、営業文面
-- `reports/`: 調査結果、分析結果、月次報告
-- `images/`: 画像生成プロンプト、画像案、素材メモ
+- `note/`: note本文、記事、販売文
+- `youtube/`: YouTube企画、台本、構成表
+- `scripts/`: スクリプト、コード、自動化ファイル
+- `reports/`: 調査、レビュー、月次などのレポート
+- `templates/`: 繰り返し使うテンプレート類
+- `prompts/`: 画像生成・動画生成プロンプト
+- `images/`: 画像ファイル、画像素材
 
 ## 運用のコツ
 

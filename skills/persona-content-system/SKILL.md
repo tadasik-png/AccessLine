@@ -92,6 +92,6 @@
 - ペルソナ設計と企画: `shared/outputs/reports/`
 - note記事: `shared/outputs/note/`
 - YouTube関連: `shared/outputs/youtube/`
-- 台本やプロンプト: `shared/outputs/scripts/`
+- 台本: `shared/outputs/scripts/`
+- プロンプト: `shared/outputs/prompts/`
 - 品質チェック結果: `shared/inbox/reports/`
-

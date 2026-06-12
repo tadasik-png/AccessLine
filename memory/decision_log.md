@@ -16,6 +16,15 @@
 
 ## ログ
 
+### 2026-06-12 保存先ルールと初心者導線の統一
+
+- 日付: 2026-06-12
+- 決定したこと: 保存先ルールを統一し、初心者は秘書AI経由を基本にする。上級者や定型作業では、直接 `shared/inbox/instructions/` を使ってもよい。現在の事業方針と9,000円note企画を `memory/business_memory.md` と `memory/project_memory.md` に記録する。
+- 理由: 保存先や依頼入口が複数に見えると、初心者が最初の操作で迷うため。AccessLineを9,000円note教材として見せるには、実践例としての前提と進行中プロジェクトをMemoryに残す必要があるため。
+- 選ばなかった案: すべての依頼を直接 `shared/inbox/instructions/` に統一する案。初心者には指示書作成自体が負担になるため、秘書AI経由を基本とした。
+- 影響するファイル・作業: `AGENTS.md`、`README.md`、`00_secretary_department/AGENTS.md`、`00_secretary_department/secretary_standard_workflow.md`、`memory/business_memory.md`、`memory/project_memory.md`
+- 次に確認すること: 完成サンプル一式を作り、秘書AI経由の流れが初心者にとって実際に分かりやすいか確認する。
+
 ### 2026-06-11 5人ペルソナ起点コンテンツ制作システムの追加
 
 - 日付: 2026-06-11
