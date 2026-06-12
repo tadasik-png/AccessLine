@@ -42,14 +42,36 @@ AccessLineは、CodexをAI社員チームとして使うための作業フォル
 
 1. 秘書AIに依頼する
 2. 秘書AIが目的、成果物、担当部署、確認事項を整理する
-3. 必要に応じて `shared/inbox/instructions/` に指示書を作る
-4. 担当部署が必要な `AGENTS.md` や `skills/` を参考に作業する
-5. 成果物を `shared/outputs/` に保存する
-6. 報告を `shared/inbox/reports/` または `00_secretary_department/final_reports/` に残す
-7. 重要な判断を `memory/decision_log.md` に追記する
+3. 商品・note・YouTube・SNS制作では、必要に応じて5人ペルソナを作る
+4. 必要に応じて `shared/inbox/instructions/` に指示書を作る
+5. 担当部署が必要な `AGENTS.md` や `skills/` を参考に作業する
+6. 成果物を `shared/outputs/` に保存する
+7. 報告を `shared/inbox/reports/` または `00_secretary_department/final_reports/` に残す
+8. 重要な判断を `memory/decision_log.md` に追記する
 
 慣れてきたら、上級者や定型作業では `shared/inbox/instructions/` に直接指示書を書いても構いません。
 迷った場合は、秘書AI経由を基本にします。
+
+## 5人ペルソナ起点の制作ルール
+
+商品、note、YouTube、SNS、販売ページなどを作るときは、本文や台本を作る前に「ターゲット客5人のペルソナ」を確認します。
+これは、誰に向けた内容かが曖昧なまま制作を進めないためです。
+
+基本の流れ:
+
+1. リサーチ結果、読者の悩み、競合、コメント、レビューなどを確認する
+2. `shared/knowledge/persona_content_rules.md` に沿ってターゲット客5人を作る
+3. `skills/persona-content-system/SKILL.md` の手順で、悩み、不安、購入条件、必要なCTAを整理する
+4. `shared/tasks/persona_content_workflow_template.md` を使い、本文や台本のどこで各ペルソナに答えるか決める
+5. その後に、構成作成、本文作成、販売文作成へ進む
+6. 公開前に `06_quality_department` が、5人それぞれに4点未満の評価がないか確認する
+
+担当の目安:
+
+- 主担当: `02_planning_department`
+- 補助担当: `05_marketing_department`
+- 本文・台本反映: `03_writing_department`
+- 最終確認: `06_quality_department`
 
 ## 秘書AIの使い方
 

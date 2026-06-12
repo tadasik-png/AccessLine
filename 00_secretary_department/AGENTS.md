@@ -111,6 +111,27 @@
 
 ---
 
+## 5人ペルソナ工程の扱い
+
+商品制作、note制作、YouTube企画、SNS投稿、販売ページ作成では、必要に応じて本文や台本を作る前に5人ペルソナ工程を挟んでください。
+
+5人ペルソナ工程の担当は、次の通りです。
+
+- 主担当：`02_planning_department`
+- 補助担当：`05_marketing_department`
+- 本文・台本への反映：`03_writing_department`
+- 最終確認：`06_quality_department`
+
+秘書AIが指示書を作る場合は、必要に応じて参照ファイルに以下を入れてください。
+
+- `shared/knowledge/persona_content_rules.md`
+- `skills/persona-content-system/SKILL.md`
+- `shared/tasks/persona_content_workflow_template.md`
+
+5人ペルソナ工程では、ターゲット客5人の悩み、欲しい未来、購入前の不安、購入条件、CTAを整理してから、構成作成、本文作成、販売文作成へ進みます。
+
+---
+
 ## 指示書を作る条件
 
 以下の場合は、チャットだけで進めず、指示書を作成してください。

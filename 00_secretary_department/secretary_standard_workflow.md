@@ -41,6 +41,19 @@
 
 必要に応じて、作業計画を `00_secretary_department/task_plans/` に作成します。
 
+### Step 2.5：5人ペルソナを作成・確認する
+
+商品制作、note制作、YouTube企画、SNS投稿、販売ページ作成では、構成、本文、台本、販売文を作る前に5人ペルソナを作成・確認します。
+
+この工程では、次のファイルを参照します。
+
+- `shared/knowledge/persona_content_rules.md`
+- `skills/persona-content-system/SKILL.md`
+- `shared/tasks/persona_content_workflow_template.md`
+
+担当は、主担当を `02_planning_department`、補助担当を `05_marketing_department`、最終確認を `06_quality_department` とします。
+5人それぞれの悩み、欲しい未来、購入前の不安、購入条件、CTAを整理してから、構成作成、本文作成、販売文作成へ進みます。
+
 ### Step 3：質問が必要か判断する
 
 作業前に質問が必要か判断します。
