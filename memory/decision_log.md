@@ -16,6 +16,24 @@
 
 ## ログ
 
+### 2026-06-14 day01-bonus-packageをai-video-studio-kitへ改名
+
+- 日付: 2026-06-14
+- 決定したこと: `/Users/tadasi/Documents/day01-bonus-package` を `/Users/tadasi/Documents/ai-video-studio-kit` へ改名し、AccessLineと補助スクリプト内の参照名も更新する。
+- 理由: `day01` は講座日付由来で、現在の用途である動画制作、動画編集、非属人動画、ゆっくり風動画の制作キットという実態が伝わりにくいため。今後の事業運用では、`ai-video-studio-kit` の方が役割を説明しやすい。
+- 選ばなかった案: `video-production`。動画生成だけに見え、video-editingやゆっくり風動画も含む実態とズレるため採用しない。
+- 影響するファイル・作業: AccessLine内の `production_handoff.md`、`projects/`、`memory/`、`README.md`、`AGENTS.md`、`ai-video-studio-kit` 内のpackage名とREADME。
+- 次に確認すること: 今後のコマンド案内では、必ず `/Users/tadasi/Documents/ai-video-studio-kit/skills/video-production` を使う。
+
+### 2026-06-14 projectsによる事業別管理と動画制作連携
+
+- 日付: 2026-06-14
+- 決定したこと: AccessLineに `projects/` を追加し、事業・チャンネル・商品ごとにターゲット、商品、競合、訴求、禁止表現、素材、動画ブリーフを分けて管理する。マーケティング整理はAccessLineで行い、ai-video-studio-kitには `production_handoff.md` で引き渡す。
+- 理由: `shared/outputs/` と `memory/` だけでは、複数事業のターゲットや訴求が混ざり、台本精度が落ちるため。動画生成パッケージは制作実行に集中させ、マーケティング判断はAccessLine側に置く方が運用しやすいため。
+- 選ばなかった案: ai-video-studio-kit側にマーケティング工程を直接追加する案。動画生成パイプラインが重くなり、事業別の文脈管理がしづらくなるため採用しない。
+- 影響するファイル・作業: `projects/README.md`, `projects/_template/`, `projects/ai-side-hustle-video-lab/`, `README.md`, `AGENTS.md`, `00_secretary_department/secretary_standard_workflow.md`, ai-video-studio-kit `video-production/SKILL.md`
+- 次に確認すること: 1本目の動画台本を作成し、`production_handoff.md` から ai-video-studio-kit の `runs/{run}/brief.md` へ渡せるか確認する。
+
 ### 2026-06-12 保存先ルールと初心者導線の統一
 
 - 日付: 2026-06-12

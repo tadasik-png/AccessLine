@@ -24,6 +24,7 @@
 ## フォルダの使い分け
 
 - `00_company/`: 会社全体の目的、ルール、用語集
+- `projects/`: 事業、チャンネル、商品ごとの前提情報、マーケティング、動画ブリーフ
 - `shared/inbox/`: 指示、報告、質問、承認依頼、エラー共有
 - `shared/outputs/`: note、YouTube、スクリプト、レポート、テンプレート、プロンプト、画像などの成果物
 - `shared/knowledge/`: 何度も使う業務ルール
@@ -34,6 +35,7 @@
 
 ## 成果物の保存ルール
 
+- 事業別のターゲット、商品、競合、訴求、禁止表現、動画ブリーフは `projects/{project}/` に保存します。
 - note本文、記事、販売文は `shared/outputs/note/` に保存します。
 - YouTube企画、台本、構成表は `shared/outputs/youtube/` に保存します。
 - スクリプト、コード、自動化ファイルは `shared/outputs/scripts/` に保存します。

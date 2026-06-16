@@ -21,7 +21,8 @@ AccessLineは、CodexをAI社員チームとして使うための作業フォル
 2. `AGENTS.md`
 3. `00_company/rules.md`
 4. `shared/knowledge/business_rules.md`
-5. 必要な部署の `AGENTS.md`
+5. 対象事業がある場合は `projects/{project}/project.md`
+6. 必要な部署の `AGENTS.md`
 
 ## 部署の使い分け
 
@@ -42,12 +43,13 @@ AccessLineは、CodexをAI社員チームとして使うための作業フォル
 
 1. 秘書AIに依頼する
 2. 秘書AIが目的、成果物、担当部署、確認事項を整理する
-3. 商品・note・YouTube・SNS制作では、必要に応じて5人ペルソナを作る
-4. 必要に応じて `shared/inbox/instructions/` に指示書を作る
-5. 担当部署が必要な `AGENTS.md` や `skills/` を参考に作業する
-6. 成果物を `shared/outputs/` に保存する
-7. 報告を `shared/inbox/reports/` または `00_secretary_department/final_reports/` に残す
-8. 重要な判断を `memory/decision_log.md` に追記する
+3. 対象事業がある場合は `projects/{project}/` の前提情報を確認する
+4. 商品・note・YouTube・SNS制作では、必要に応じて5人ペルソナを作る
+5. 必要に応じて `shared/inbox/instructions/` に指示書を作る
+6. 担当部署が必要な `AGENTS.md` や `skills/` を参考に作業する
+7. 成果物を `shared/outputs/` または `projects/{project}/campaigns/` に保存する
+8. 報告を `shared/inbox/reports/` または `00_secretary_department/final_reports/` に残す
+9. 重要な判断を `memory/decision_log.md` に追記する
 
 慣れてきたら、上級者や定型作業では `shared/inbox/instructions/` に直接指示書を書いても構いません。
 迷った場合は、秘書AI経由を基本にします。
@@ -72,6 +74,22 @@ AccessLineは、CodexをAI社員チームとして使うための作業フォル
 - 補助担当: `05_marketing_department`
 - 本文・台本反映: `03_writing_department`
 - 最終確認: `06_quality_department`
+
+## projectsによる事業別管理
+
+事業、チャンネル、商品ごとに前提情報が変わる場合は、`projects/` に専用フォルダを作ります。
+
+例:
+
+```text
+projects/
+  _template/
+  ai-side-hustle-video-lab/
+```
+
+`projects/{project}/` には、ターゲット、商品、競合、訴求、禁止表現、素材、キャンペーン、動画ごとのブリーフを保存します。
+
+動画制作では、AccessLineで `marketing_brief.md`、`video_brief.md`、`production_handoff.md` を作り、ai-video-studio-kitへ渡して動画化します。
 
 ## 秘書AIの使い方
 

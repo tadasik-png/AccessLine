@@ -34,6 +34,8 @@
 - 制約条件
 - 希望する保存先
 
+対象プロジェクトがある場合は、先に `projects/{project}/project.md`、`audience.md`、`offer.md`、`marketing_strategy.md`、`content_policy.md` を確認します。
+
 ### Step 2：依頼内容を整理する
 
 依頼をそのまま実行せず、作業として扱いやすい形に整理します。
@@ -121,9 +123,11 @@ shared/inbox/instructions/
 
 成果物は、原則として `shared/outputs/` 以下に保存します。
 用途に合わせて保存先を選びます。
+事業、チャンネル、商品に紐づく成果物は、必要に応じて `projects/{project}/` にも保存します。
 
 主な保存先:
 
+- 事業別の前提、キャンペーン、動画ブリーフ: `projects/{project}/`
 - note本文、記事、販売文: `shared/outputs/note/`
 - YouTube企画、台本、構成表: `shared/outputs/youtube/`
 - スクリプト、コード、自動化ファイル: `shared/outputs/scripts/`
@@ -131,6 +135,8 @@ shared/inbox/instructions/
 - テンプレート類: `shared/outputs/templates/`
 - 画像生成・動画生成プロンプト: `shared/outputs/prompts/`
 - 画像ファイルや画像素材: `shared/outputs/images/`
+
+動画制作でai-video-studio-kitへ渡す場合は、動画ごとに `production_handoff.md` を作成し、run名、動画タイプ、入力ファイル、禁止表現、完了条件を明記します。
 
 ### Step 9：`00_secretary_department/final_reports/` に最終報告を作る
 
